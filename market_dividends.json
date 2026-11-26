@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-26",
+  "entries": {
+    "1414": {
+      "annualDividend": 45.75,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/1414.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "1605": {
+      "annualDividend": 112.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/1605.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "1911": {
+      "annualDividend": 50.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/1911.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "1925": {
+      "annualDividend": 94.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/1925.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "1928": {
+      "annualDividend": 146.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/1928.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2060": {
+      "annualDividend": 52.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2060.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2502": {
+      "annualDividend": 62.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2502.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2503": {
+      "annualDividend": 76.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2503.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2768": {
+      "annualDividend": 180.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2768.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2802": {
+      "annualDividend": 52.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2802.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "287A": {
+      "annualDividend": 62.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/287A.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "2914": {
+      "annualDividend": 136.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/2914.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4063": {
+      "annualDividend": 116.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4063.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4205": {
+      "annualDividend": 79.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4205.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4208": {
+      "annualDividend": 160.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4208.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4502": {
+      "annualDividend": 204.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4502.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4503": {
+      "annualDividend": 80.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4503.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4507": {
+      "annualDividend": 92.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4507.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "4668": {
+      "annualDividend": 29.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/4668.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "5020": {
+      "annualDividend": 38.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/5020.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "5108": {
+      "annualDividend": 130.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/5108.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "5288": {
+      "annualDividend": 70.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/5288.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "5401": {
+      "annualDividend": 24.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/5401.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "6301": {
+      "annualDividend": 190.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/6301.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "6479": {
+      "annualDividend": 60.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/6479.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "6501": {
+      "annualDividend": 59.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/6501.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "6506": {
+      "annualDividend": 72.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/6506.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "7011": {
+      "annualDividend": 30.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/7011.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "7164": {
+      "annualDividend": 125.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/7164.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "7203": {
+      "annualDividend": 100.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/7203.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "7267": {
+      "annualDividend": 70.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/7267.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "7272": {
+      "annualDividend": 70.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/7272.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8001": {
+      "annualDividend": 44.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8001.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8031": {
+      "annualDividend": 130.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8031.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8058": {
+      "annualDividend": 126.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8058.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8306": {
+      "annualDividend": 104.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8306.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8316": {
+      "annualDividend": 100.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8316.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8473": {
+      "annualDividend": 105.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8473.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8584": {
+      "annualDividend": 200.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8584.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8591": {
+      "annualDividend": 175.9,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8591.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8593": {
+      "annualDividend": 52.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8593.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8729": {
+      "annualDividend": 8.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8729.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8766": {
+      "annualDividend": 15.67,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8766.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "8802": {
+      "annualDividend": 50.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/8802.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9020": {
+      "annualDividend": 88.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9020.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9039": {
+      "annualDividend": 174.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9039.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9432": {
+      "annualDividend": 5.4,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9432.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9433": {
+      "annualDividend": 84.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9433.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9434": {
+      "annualDividend": 8.7,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9434.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9503": {
+      "annualDividend": 80.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9503.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9531": {
+      "annualDividend": 120.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9531.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    },
+    "9882": {
+      "annualDividend": 68.0,
+      "publishedAt": null,
+      "shareBasisDate": "2026-11-26",
+      "importedAt": "2026-11-26",
+      "provider": "yahoo",
+      "fetchedAt": "2026-11-26",
+      "source": "https://finance.yahoo.com/quote/9882.T/",
+      "period": "Yahoo indicated annual rate; company forecast not verified"
+    }
+  },
+  "splits": [
+    {
+      "id": "yahoo:1414:2025-12-29",
+      "code": "1414",
+      "date": "2025-12-29",
+      "before": 1,
+      "after": 4.0,
+      "source": "https://finance.yahoo.com/quote/1414.T/history/"
+    },
+    {
+      "id": "yahoo:1911:2025-06-27",
+      "code": "1911",
+      "date": "2025-06-27",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/1911.T/history/"
+    },
+    {
+      "id": "yahoo:1925:2026-09-29",
+      "code": "1925",
+      "date": "2026-09-29",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/1925.T/history/"
+    },
+    {
+      "id": "yahoo:2502:2024-09-27",
+      "code": "2502",
+      "date": "2024-09-27",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/2502.T/history/"
+    },
+    {
+      "id": "yahoo:2802:2025-03-28",
+      "code": "2802",
+      "date": "2025-03-28",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/2802.T/history/"
+    },
+    {
+      "id": "yahoo:4063:2023-03-30",
+      "code": "4063",
+      "date": "2023-03-30",
+      "before": 1,
+      "after": 5.0,
+      "source": "https://finance.yahoo.com/quote/4063.T/history/"
+    },
+    {
+      "id": "yahoo:4507:2024-09-27",
+      "code": "4507",
+      "date": "2024-09-27",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/4507.T/history/"
+    },
+    {
+      "id": "yahoo:5108:2025-12-29",
+      "code": "5108",
+      "date": "2025-12-29",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/5108.T/history/"
+    },
+    {
+      "id": "yahoo:5401:2025-09-29",
+      "code": "5401",
+      "date": "2025-09-29",
+      "before": 1,
+      "after": 5.0,
+      "source": "https://finance.yahoo.com/quote/5401.T/history/"
+    },
+    {
+      "id": "yahoo:6501:2024-06-27",
+      "code": "6501",
+      "date": "2024-06-27",
+      "before": 1,
+      "after": 5.0,
+      "source": "https://finance.yahoo.com/quote/6501.T/history/"
+    },
+    {
+      "id": "yahoo:7011:2024-03-28",
+      "code": "7011",
+      "date": "2024-03-28",
+      "before": 1,
+      "after": 10.0,
+      "source": "https://finance.yahoo.com/quote/7011.T/history/"
+    },
+    {
+      "id": "yahoo:7164:2025-03-28",
+      "code": "7164",
+      "date": "2025-03-28",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/7164.T/history/"
+    },
+    {
+      "id": "yahoo:7267:2023-09-28",
+      "code": "7267",
+      "date": "2023-09-28",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/7267.T/history/"
+    },
+    {
+      "id": "yahoo:7272:2023-12-28",
+      "code": "7272",
+      "date": "2023-12-28",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/7272.T/history/"
+    },
+    {
+      "id": "yahoo:8001:2025-12-29",
+      "code": "8001",
+      "date": "2025-12-29",
+      "before": 1,
+      "after": 5.0,
+      "source": "https://finance.yahoo.com/quote/8001.T/history/"
+    },
+    {
+      "id": "yahoo:8031:2024-06-27",
+      "code": "8031",
+      "date": "2024-06-27",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/8031.T/history/"
+    },
+    {
+      "id": "yahoo:8058:2023-12-28",
+      "code": "8058",
+      "date": "2023-12-28",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/8058.T/history/"
+    },
+    {
+      "id": "yahoo:8316:2024-09-27",
+      "code": "8316",
+      "date": "2024-09-27",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/8316.T/history/"
+    },
+    {
+      "id": "yahoo:8316:2026-09-29",
+      "code": "8316",
+      "date": "2026-09-29",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/8316.T/history/"
+    },
+    {
+      "id": "yahoo:8473:2025-11-27",
+      "code": "8473",
+      "date": "2025-11-27",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/8473.T/history/"
+    },
+    {
+      "id": "yahoo:8766:2022-09-29",
+      "code": "8766",
+      "date": "2022-09-29",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/8766.T/history/"
+    },
+    {
+      "id": "yahoo:8766:2026-09-29",
+      "code": "8766",
+      "date": "2026-09-29",
+      "before": 1,
+      "after": 15.0,
+      "source": "https://finance.yahoo.com/quote/8766.T/history/"
+    },
+    {
+      "id": "yahoo:9020:2024-03-28",
+      "code": "9020",
+      "date": "2024-03-28",
+      "before": 1,
+      "after": 3.0,
+      "source": "https://finance.yahoo.com/quote/9020.T/history/"
+    },
+    {
+      "id": "yahoo:9039:2023-09-28",
+      "code": "9039",
+      "date": "2023-09-28",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/9039.T/history/"
+    },
+    {
+      "id": "yahoo:9432:2023-06-29",
+      "code": "9432",
+      "date": "2023-06-29",
+      "before": 1,
+      "after": 25.0,
+      "source": "https://finance.yahoo.com/quote/9432.T/history/"
+    },
+    {
+      "id": "yahoo:9433:2025-03-28",
+      "code": "9433",
+      "date": "2025-03-28",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/9433.T/history/"
+    },
+    {
+      "id": "yahoo:9434:2024-09-27",
+      "code": "9434",
+      "date": "2024-09-27",
+      "before": 1,
+      "after": 10.0,
+      "source": "https://finance.yahoo.com/quote/9434.T/history/"
+    },
+    {
+      "id": "yahoo:9882:2025-03-28",
+      "code": "9882",
+      "date": "2025-03-28",
+      "before": 1,
+      "after": 2.0,
+      "source": "https://finance.yahoo.com/quote/9882.T/history/"
+    }
+  ],
+  "failures": {
+    "200A": "fetch failed or annual rate unavailable",
+    "4755": "fetch failed or annual rate unavailable"
+  }
+}
